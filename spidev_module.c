@@ -126,7 +126,6 @@ SpiDev_new(PyTypeObject *type, PyObject *args, PyObject *kwds)
 	self->bits_per_word = 0;
 	self->max_speed_hz = 0;
 
-	Py_INCREF(self);
 	return (PyObject *)self;
 }
 
